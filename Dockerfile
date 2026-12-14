@@ -1,4 +1,4 @@
-FROM maven:3.8-eclipse-temurin-17 as maven
+FROM maven:3.9-eclipse-temurin-17 AS maven
 COPY ./pom.xml ./pom.xml
 COPY ./src ./src
 RUN mvn package --batch-mode
